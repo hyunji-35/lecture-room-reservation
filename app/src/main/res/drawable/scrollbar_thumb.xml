@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 스크롤바 막대가 트랙 맨 위/아래에 딱 붙지 않고, 좌우(스크롤뷰의 paddingEnd)와 비슷한
+     정도의 여백을 위아래로도 두도록 inset을 준다. 스크롤 위치와 상관없이(맨 위/맨 아래에서도)
+     막대와 트랙 끝 사이에 항상 이 여백이 유지된다. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetTop="8dp"
+    android:insetBottom="8dp">
+    <shape android:shape="rectangle">
+        <solid android:color="@color/scrollbar_thumb"/>
+        <corners android:radius="10dp"/>
+    </shape>
+</inset>

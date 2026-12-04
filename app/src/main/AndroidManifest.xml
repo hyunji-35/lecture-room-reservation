@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
+    <application
+        android:name=".AppContext"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Lectureroom_test"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"/>
+
+        <activity android:name=".AlertActivity"
+            android:exported="false"/>
+
+        <activity android:name=".NoticeActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".RoomTimetableActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".ReserveActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".StatusActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".ShareActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".MyPageActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".CurrentReservationsActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".PastReservationsActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false"/>
+    </application>
+
+</manifest>

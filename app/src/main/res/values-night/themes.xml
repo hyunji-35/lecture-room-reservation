@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Lectureroom_test" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 앱 화면들이 다크모드와 무관하게 흰 배경을 그대로 쓰고 있어서, 상태바도 라이트 모드와 동일하게 맞춤 -->
+        <item name="colorPrimary">@color/brand_blue</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

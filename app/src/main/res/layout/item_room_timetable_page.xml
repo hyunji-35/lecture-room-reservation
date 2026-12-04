@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <TableLayout
+            android:id="@+id/tableTimetable"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@color/white"
+            android:stretchColumns="0,1,2,3,4,5">
+            <TableRow>
+                <TextView style="@style/weekday" android:text="시간"/>
+                <TextView style="@style/weekday" android:text="월요일"/>
+                <TextView style="@style/weekday" android:text="화요일"/>
+                <TextView style="@style/weekday" android:text="수요일"/>
+                <TextView style="@style/weekday" android:text="목요일"/>
+                <TextView style="@style/weekday" android:text="금요일"/>
+            </TableRow>
+        </TableLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Lectureroom_test" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 앱 브랜드 색 적용, 상태바는 흰 배경 + 어두운 아이콘으로 통일 -->
+        <item name="colorPrimary">@color/brand_blue</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.Lectureroom_test" parent="Base.Theme.Lectureroom_test" />
+</resources>

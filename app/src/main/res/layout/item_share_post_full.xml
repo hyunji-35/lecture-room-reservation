@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:paddingVertical="14dp"
+    android:paddingHorizontal="14dp">
+
+    <!-- 카드: 좌우 여백을 동일하게 줘서 화면 크기와 무관하게 피그마와 같은 비율 유지 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView
+                android:layout_width="21dp"
+                android:layout_height="21dp"
+                android:src="@drawable/ic_person"/>
+            <TextView
+                android:id="@+id/tvAuthor"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:textSize="12sp"
+                android:singleLine="true"
+                android:ellipsize="end"
+                tools:text="김OO(25학번)"/>
+            <ImageView
+                android:id="@+id/ivPostMenu"
+                android:layout_width="21dp"
+                android:layout_height="21dp"
+                android:padding="2dp"
+                android:src="@drawable/ic_kebab"
+                android:visibility="gone"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_field_outline">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <!-- 제목 -->
+                <TextView
+                    android:id="@+id/tvTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_toStartOf="@+id/tvHeaderDate"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginEnd="6dp"
+                    android:singleLine="true"
+                    android:ellipsize="end"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    tools:text="PC26실에서 같이 공부하실 분!"/>
+                <!-- 작성 날짜: 항상 카드 오른쪽 위 고정 -->
+                <TextView
+                    android:id="@+id/tvHeaderDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginEnd="15dp"
+                    android:textSize="10sp"
+                    android:textColor="#656565"
+                    tools:text="2026.07.24 10:00"/>
+            </RelativeLayout>
+
+            <!-- 강의실 / 날짜 / 시간 / 목적 / 최대 인원 수 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvInfoRoom"
+                    style="@style/ShareInfoText"
+                    tools:text="강의실: PC26"/>
+                <TextView
+                    android:id="@+id/tvInfoDate"
+                    style="@style/ShareInfoText"
+                    tools:text="날짜: 2026.07.24"/>
+                <TextView
+                    android:id="@+id/tvInfoTime"
+                    style="@style/ShareInfoText"
+                    tools:text="시간: 10:00 ~ 14:00"/>
+                <TextView
+                    android:id="@+id/tvInfoPurpose"
+                    style="@style/ShareInfoText"
+                    tools:text="목적: 공부하면서 같이 얘기도 하고 싶습니다:)"/>
+                <TextView
+                    android:id="@+id/tvInfoMax"
+                    style="@style/ShareInfoText"
+                    tools:text="최대 인원 수: 5명"/>
+            </LinearLayout>
+
+            <!-- 카테고리 태그 / 인원 수 버튼: 같은 줄, 박스 안쪽에 고정 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:paddingBottom="15dp">
+
+                <LinearLayout
+                    android:id="@+id/llTags"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical|start"
+                    android:orientation="horizontal"/>
+                <TextView
+                    android:id="@+id/tvCount"
+                    android:layout_width="57dp"
+                    android:layout_height="30dp"
+                    android:background="@drawable/bg_count"
+                    android:gravity="center"
+                    android:textSize="12sp"
+                    tools:text="3 / 5"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Android 11(API 30) 이하 기기의 자동 백업 규칙.
+   https://developer.android.com/guide/topics/data/autobackup
+
+   현재 설정: 별도 규칙 없이 기본 백업 동작을 따른다. (data_extraction_rules.xml 설명 참고)
+   개선 메모: 저장된 로그인 정보를 백업에서 빼려면 아래 exclude 규칙을 활성화한다.
+-->
+<full-backup-content>
+    <!--
+    <exclude domain="sharedpref" path="login_prefs.xml"/>
+    -->
+</full-backup-content>

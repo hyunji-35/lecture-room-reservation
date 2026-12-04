@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="FormLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="FormDivider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:layout_marginTop">15dp</item>
+        <item name="android:background">#F3F3F3</item>
+    </style>
+
+    <style name="weekday">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">28dp</item>
+        <item name="android:layout_marginEnd">1dp</item>
+        <item name="android:layout_marginBottom">1dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@color/brand_blue</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">8sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="period">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_marginEnd">1dp</item>
+        <item name="android:layout_marginBottom">1dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">6sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">#F2F2F7</item>
+    </style>
+
+    <style name="RoomChip">
+        <item name="android:layout_height">35dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">#333333</item>
+        <item name="android:background">@drawable/bg_status_default</item>
+    </style>
+
+    <style name="ReserveConfirmDialogTheme" parent="Theme.AppCompat.Light.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowMinWidthMajor">0%</item>
+        <item name="android:windowMinWidthMinor">0%</item>
+        <!-- 뒷배경 dim은 DialogUtils에서 dialog_dim 색으로 직접 적용하므로 시스템 기본 dim은 끔 -->
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+
+    <!-- 강의실 공유 전체 페이지 카드 속 정보 한 줄(강의실/날짜/시간/목적/최대 인원 수) -->
+    <style name="ShareInfoText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:layout_marginStart">15dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <!-- 강의실 공유 글 카드의 ... 메뉴(수정하기/삭제하기) 팝업: 흰 배경 + 둥근 모서리 + 좁은 폭 -->
+    <style name="SharePostPopupMenu" parent="Widget.AppCompat.PopupMenu">
+        <item name="android:popupBackground">@drawable/bg_popup_menu_rounded</item>
+        <item name="android:popupElevation">4dp</item>
+    </style>
+
+    <style name="SharePostPopupMenuOverlay" parent="ThemeOverlay.AppCompat.Light">
+        <item name="popupMenuStyle">@style/SharePostPopupMenu</item>
+        <item name="android:popupMenuStyle">@style/SharePostPopupMenu</item>
+        <item name="android:listPreferredItemPaddingLeft">8dp</item>
+        <item name="android:listPreferredItemPaddingRight">8dp</item>
+        <item name="android:listPreferredItemPaddingStart">8dp</item>
+        <item name="android:listPreferredItemPaddingEnd">8dp</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/SharePostPopupMenuText</item>
+    </style>
+
+    <style name="SharePostPopupMenuText" parent="TextAppearance.AppCompat.Widget.PopupMenu.Large">
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- 강의실 공유 작성 카드 속 라벨(강의실:, 날짜: 등) -->
+    <style name="ShareFormLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:layout_marginStart">30dp</item>
+        <item name="android:layout_marginEnd">5dp</item>
+    </style>
+</resources>

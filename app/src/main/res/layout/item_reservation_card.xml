@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="30dp"
+    android:layout_marginEnd="30dp"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_status_card"
+    android:orientation="horizontal"
+    android:paddingVertical="15dp">
+
+    <!-- 라벨 컬럼 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:text="강의실"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:text="날짜"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:text="시간"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:text="공유"
+            android:textSize="16sp"/>
+    </LinearLayout>
+
+    <!-- 값 컬럼 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvCardRoom"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:minWidth="55dp"
+            android:paddingHorizontal="8dp"
+            android:background="@drawable/bg_status_selection"
+            android:gravity="center"
+            android:textColor="#878787"
+            android:textSize="15sp"/>
+
+        <TextView
+            android:id="@+id/tvCardDate"
+            android:layout_width="100dp"
+            android:layout_height="28dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/bg_status_selection"
+            android:gravity="center"
+            android:textColor="#878787"
+            android:textSize="15sp"/>
+
+        <TextView
+            android:id="@+id/tvCardTime"
+            android:layout_width="100dp"
+            android:layout_height="28dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/bg_status_selection"
+            android:gravity="center"
+            android:textColor="#878787"
+            android:textSize="15sp"/>
+
+        <TextView
+            android:id="@+id/tvCardShared"
+            android:layout_width="30dp"
+            android:layout_height="28dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/bg_status_selection"
+            android:gravity="center"
+            android:textColor="#878787"
+            android:textSize="15sp"/>
+    </LinearLayout>
+</LinearLayout>

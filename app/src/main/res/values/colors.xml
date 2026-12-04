@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_blue">#5E81CC</color>
+    <color name="brand_green">#8AC7AF</color>
+    <color name="brand_red">#E77F7F</color>
+    <color name="border_light">#F2F2F2</color>
+    <color name="border_field">#DBDBDB</color>
+    <color name="chip_border">#E2E2E2</color>
+    <color name="timetable">#F2F2F7</color>
+    <color name="nav_gray">#999999</color>
+    <color name="scrollbar_thumb">#E0E0E0</color>
+
+    <!-- 확인 다이얼로그(취소/수정/거절/삭제) 공통 뒷배경: #757575, 30% 불투명도 -->
+    <color name="dialog_dim">#4D757575</color>
+
+    <!-- 강의실 공유 글 작성 다이얼로그(바텀시트) 전용 뒷배경: 검정 50% 불투명도 -->
+    <color name="dialog_dim_share_write">#80000000</color>
+
+    <!-- 강의실 공유 카테고리 -->
+    <color name="tag_free">#545DA3</color>
+    <color name="tag_meeting">#71B1A1</color>
+    <color name="tag_talk">#8AC7AF</color>
+    <color name="tag_study">#5E81CC</color>
+</resources>

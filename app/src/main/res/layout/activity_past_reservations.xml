@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <RelativeLayout
+        android:id="@+id/tvHeaderTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:paddingVertical="12dp">
+
+        <ImageView
+            android:id="@+id/ivBack"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="10dp"
+            android:contentDescription="뒤로가기"
+            android:src="@drawable/ic_back"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="강의실 예약 취소/수정"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+    </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/cardScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="670dp"
+        android:layout_below="@+id/tvHeaderTitle"
+        android:layout_marginHorizontal="28dp"
+        android:background="@drawable/bg_card_white"
+        android:elevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="15dp">
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="강의실"/>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/roomChipGroup"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:id="@+id/chipPC21"
+                        android:layout_width="wrap_content"
+                        android:layout_height="29dp"
+                        android:layout_marginEnd="8dp"
+                        android:minWidth="60dp"
+                        android:paddingHorizontal="12dp"
+                        android:gravity="center"
+                        android:background="@drawable/bg_chip_default"
+                        android:textSize="15sp"
+                        android:textColor="#C1C1C1"
+                        android:text="PC21"/>
+                    <TextView
+                        android:id="@+id/chipPC22"
+                        android:layout_width="wrap_content"
+                        android:layout_height="29dp"
+                        android:layout_marginEnd="8dp"
+                        android:minWidth="60dp"
+                        android:paddingHorizontal="12dp"
+                        android:gravity="center"
+                        android:background="@drawable/bg_chip_default"
+                        android:textSize="15sp"
+                        android:textColor="#C1C1C1"
+                        android:text="PC22"/>
+                    <TextView
+                        android:id="@+id/chipPC23"
+                        android:layout_width="wrap_content"
+                        android:layout_height="29dp"
+                        android:layout_marginEnd="8dp"
+                        android:minWidth="60dp"
+                        android:paddingHorizontal="12dp"
+                        android:gravity="center"
+                        android:background="@drawable/bg_chip_default"
+                        android:textSize="15sp"
+                        android:textColor="#C1C1C1"
+                        android:text="PC23"/>
+                    <TextView
+                        android:id="@+id/chipPC25"
+                        android:layout_width="wrap_content"
+                        android:layout_height="29dp"
+                        android:layout_marginEnd="8dp"
+                        android:minWidth="60dp"
+                        android:paddingHorizontal="12dp"
+                        android:gravity="center"
+                        android:background="@drawable/bg_chip_default"
+                        android:textSize="15sp"
+                        android:textColor="#C1C1C1"
+                        android:text="PC25"/>
+                    <TextView
+                        android:id="@+id/chipPC26"
+                        android:layout_width="wrap_content"
+                        android:layout_height="29dp"
+                        android:layout_marginEnd="8dp"
+                        android:minWidth="60dp"
+                        android:paddingHorizontal="12dp"
+                        android:gravity="center"
+                        android:background="@drawable/bg_chip_default"
+                        android:textSize="15sp"
+                        android:textColor="#C1C1C1"
+                        android:text="PC26"/>
+                    <TextView
+                        android:id="@+id/chipDXBigData"
+                        android:layout_width="wrap_content"
+                        android:layout_height="29dp"
+                        android:minWidth="60dp"
+                        android:paddingHorizontal="12dp"
+                        android:gravity="center"
+                        android:background="@drawable/bg_chip_default"
+                        android:textSize="15sp"
+                        android:textColor="#C1C1C1"
+                        android:text="DX-BigData"/>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <View style="@style/FormDivider"/>
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="날짜"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tvDateYear"
+                    android:layout_width="62dp"
+                    android:layout_height="29dp"
+                    android:background="@drawable/bg_chip_default"
+                    android:gravity="center"
+                    android:text="0000"
+                    android:textColor="#C1C1C1"
+                    android:textSize="14sp"/>
+                <TextView
+                    android:id="@+id/tvDateMonth"
+                    android:layout_width="46dp"
+                    android:layout_height="29dp"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/bg_chip_default"
+                    android:gravity="center"
+                    android:text="00"
+                    android:textColor="#C1C1C1"
+                    android:textSize="14sp"/>
+                <TextView
+                    android:id="@+id/tvDateDay"
+                    android:layout_width="46dp"
+                    android:layout_height="29dp"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/bg_chip_default"
+                    android:gravity="center"
+                    android:text="00"
+                    android:textColor="#C1C1C1"
+                    android:textSize="14sp"/>
+                <ImageView
+                    android:id="@+id/ivCalendarIcon"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:layout_marginStart="10dp"
+                    android:src="@drawable/ic_past_calendar"/>
+            </LinearLayout>
+
+            <View style="@style/FormDivider"/>
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="시간"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <EditText
+                    android:id="@+id/etStartHour"
+                    android:layout_width="40dp"
+                    android:layout_height="29dp"
+                    android:background="@drawable/bg_chip_default"
+                    android:gravity="center"
+                    android:hint="00"
+                    android:textSize="14sp"
+                    android:textColorHint="#C1C1C1"
+                    android:inputType="number"
+                    android:maxLength="2"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="2dp"
+                    android:text=" : "
+                    android:textStyle="bold"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/etStartMinute"
+                    android:layout_width="40dp"
+                    android:layout_height="29dp"
+                    android:background="@drawable/bg_chip_default"
+                    android:gravity="center"
+                    android:hint="00"
+                    android:textSize="14sp"
+                    android:textColorHint="#C1C1C1"
+                    android:inputType="number"
+                    android:maxLength="2"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="2dp"
+                    android:text=" ~ "
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/etEndHour"
+                    android:layout_width="40dp"
+                    android:layout_height="29dp"
+                    android:background="@drawable/bg_chip_default"
+                    android:gravity="center"
+                    android:hint="00"
+                    android:textSize="14sp"
+                    android:textColorHint="#C1C1C1"
+                    android:inputType="number"
+                    android:maxLength="2"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="2dp"
+                    android:text=" : "
+                    android:textStyle="bold"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/etEndMinute"
+                    android:layout_width="40dp"
+                    android:layout_height="29dp"
+                    android:background="@drawable/bg_chip_default"
+                    android:gravity="center"
+                    android:hint="00"
+                    android:textSize="14sp"
+                    android:textColorHint="#C1C1C1"
+                    android:inputType="number"
+                    android:maxLength="2"/>
+            </LinearLayout>
+
+            <View style="@style/FormDivider"/>
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="인원 수"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tvHeadCount"
+                    android:layout_width="45dp"
+                    android:layout_height="29dp"
+                    android:background="@drawable/bg_chip_default"
+                    android:gravity="center"
+                    android:textSize="15sp"
+                    android:text="1"
+                    android:textColor="#C1C1C1"/>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="29dp"
+                    android:layout_marginStart="3dp"
+                    android:orientation="vertical"
+                    android:gravity="center">
+                    <ImageView
+                        android:id="@+id/btnHeadCountUp"
+                        android:layout_width="16dp"
+                        android:layout_height="10dp"
+                        android:padding="2dp"
+                        android:src="@drawable/ic_stepper_up"/>
+                    <ImageView
+                        android:id="@+id/btnHeadCountDown"
+                        android:layout_width="16dp"
+                        android:layout_height="10dp"
+                        android:padding="2dp"
+                        android:src="@drawable/ic_stepper_down"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <View style="@style/FormDivider"/>
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="학생"/>
+
+            <LinearLayout
+                android:id="@+id/studentList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical"/>
+
+            <View style="@style/FormDivider"/>
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="사유"/>
+
+            <EditText
+                android:id="@+id/etReason"
+                android:layout_width="match_parent"
+                android:layout_height="29dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_chip_default"
+                android:paddingHorizontal="12dp"
+                android:hint="강의실 사용 목적을 작성해주세요"
+                android:textColorHint="#C1C1C1"
+                android:textSize="13sp"
+                android:maxLines="1"/>
+
+            <View style="@style/FormDivider"/>
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="강의실 공유"/>
+
+            <ImageView
+                android:id="@+id/ivShareToggle"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_chip_default"/>
+
+            <TextView
+                android:id="@+id/tvShareHint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:textStyle="italic"
+                android:textColor="@color/nav_gray"
+                android:textSize="11dp"
+                android:text="*강의실 공유 글은 [강의실 공유] 페이지에서 따로 작성해주세요."
+                android:visibility="gone"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="15dp">
+                <TextView
+                    android:id="@+id/btnCancelReservation"
+                    android:layout_width="114dp"
+                    android:layout_height="39dp"
+                    android:background="@drawable/bg_cancel"
+                    android:backgroundTint="#D7D7D7"
+                    android:gravity="center"
+                    android:layout_marginStart="25dp"
+                    android:text="최소하기"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"/>
+                <TextView
+                    android:id="@+id/btnEditReservation"
+                    android:layout_width="114dp"
+                    android:layout_height="39dp"
+                    android:background="@drawable/bg_edit"
+                    android:backgroundTint="#D7D7D7"
+                    android:gravity="center"
+                    android:layout_marginStart="50dp"
+                    android:text="수정하기"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include
+        android:id="@+id/bottomNav"
+        layout="@layout/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>

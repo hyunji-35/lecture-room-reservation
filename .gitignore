@@ -1,0 +1,33 @@
+# Android / Gradle
+*.iml
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+app/release/
+app/debug/
+output-metadata.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 비밀 정보 (절대 커밋하지 않기)
+local.properties
+google-services.json
+keystore.properties
+*.jks
+*.keystore
+.env
+.env.*
+secrets.properties
+
+# 압축 파일
+*.zip

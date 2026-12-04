@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Android 12(API 31) 이상 기기의 백업 규칙.
+   https://developer.android.com/about/versions/12/backup-restore#xml-changes
+
+   현재 설정: 별도 include/exclude 규칙 없이 Android 기본 백업 동작을 따른다.
+   - 예약·알림·공지·공유글 데이터는 Firestore에 저장되므로 기기 백업 대상이 아니다.
+   - 기기에 남는 것은 로그인 정보 기억용 SharedPreferences(login_prefs) 정도다.
+
+   개선 메모: 저장된 로그인 정보가 클라우드 백업·기기 이전에 포함되지 않게 하려면
+   아래 주석의 exclude 규칙을 활성화한다. (현재 버전에서는 적용하지 않음)
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <!--
+        <exclude domain="sharedpref" path="login_prefs.xml"/>
+        -->
+    </cloud-backup>
+    <!--
+    <device-transfer>
+        <exclude domain="sharedpref" path="login_prefs.xml"/>
+    </device-transfer>
+    -->
+</data-extraction-rules>

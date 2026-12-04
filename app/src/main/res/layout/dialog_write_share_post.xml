@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card_top_rounded"
+    android:orientation="vertical">
+
+    <!-- 카드 안쪽 위쪽 그림자: 카드가 살짝 떠 있는 느낌을 주기 위한 그라데이션 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:background="@drawable/bg_card_inner_shadow_top"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <!-- 드래그 핸들 -->
+        <View
+            android:layout_width="80dp"
+            android:layout_height="5dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="170dp"
+            android:background="@drawable/bg_drag_handle"/>
+        <!-- 저장 -->
+        <TextView
+            android:id="@+id/tvSave"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="348dp"
+            android:layout_marginTop="17dp"
+            android:text="저장"
+            android:textColor="#CCCCCC"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+    </RelativeLayout>
+
+    <!-- 제목 -->
+    <EditText
+        android:id="@+id/etTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@null"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="17dp"
+        android:hint="제목"
+        android:textColor="@color/black"
+        android:textColorHint="#BCBCBC"
+        android:textSize="22sp"
+        android:textStyle="bold"/>
+    <TextView
+        android:layout_width="360dp"
+        android:layout_height="2dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:background="#D8D8D8"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:orientation="vertical">
+        <!-- 강의실 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                style="@style/ShareFormLabel"
+                android:text="강의실:"/>
+
+            <EditText
+                android:id="@+id/etRoom"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@null"
+                android:hint="PC00 or DX-00"
+                android:singleLine="true"
+                android:textColor="#D5D3D3"
+                android:textColorHint="#D5D3D3"
+                android:textSize="17sp"/>
+        </LinearLayout>
+
+        <!-- 날짜 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/ShareFormLabel"
+                android:text="날짜:"/>
+
+            <TextView
+                android:id="@+id/tvDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="0000.00.00"
+                android:textColor="#D5D3D3"
+                android:textSize="17sp"/>
+        </LinearLayout>
+
+        <!-- 시간 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/ShareFormLabel"
+                android:text="시간:"/>
+
+            <EditText
+                android:id="@+id/etStartTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:hint="00:00"
+                android:textColor="#D5D3D3"
+                android:textColorHint="#D5D3D3"
+                android:textSize="17sp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text=" ~ "
+                android:textColor="#000000"/>
+            <EditText
+                android:id="@+id/etEndTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:hint="00:00"
+                android:textColor="#D5D3D3"
+                android:textColorHint="#D5D3D3"
+                android:textSize="17sp"/>
+        </LinearLayout>
+
+        <!-- 목적 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/ShareFormLabel"
+                android:text="목적:"/>
+
+            <EditText
+                android:id="@+id/etPurpose"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@null"
+                android:hint="강의실 예약 목적을 작성해주세요."
+                android:maxLines="2"
+                android:textColor="#D5D3D3"
+                android:textColorHint="#D5D3D3"
+                android:textSize="17sp"/>
+        </LinearLayout>
+
+        <!-- 최대 인원 수 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/ShareFormLabel"
+                android:text="최대 인원 수:" />
+
+            <EditText
+                android:id="@+id/etMaxCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:baselineAligned="false"
+                android:hint="0"
+                android:inputType="number"
+                android:maxLength="2"
+                android:textColor="#D5D3D3"
+                android:textColorHint="#D5D3D3"
+                android:textSize="17sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 카테고리 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:layout_marginStart="30dp"
+        android:text="카테고리(중복 가능)"
+        android:textSize="17sp"
+        android:textStyle="bold"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="30dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/chipFree"
+            android:layout_width="42dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_tag_free_outline"
+            android:gravity="center"
+            android:layout_marginStart="30dp"
+            android:text="자유"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/chipMeeting"
+            android:layout_width="42dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_tag_meeting_outline"
+            android:gravity="center"
+            android:layout_marginStart="7dp"
+            android:text="회의"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/chipTalk"
+            android:layout_width="42dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_tag_talk_outline"
+            android:gravity="center"
+            android:layout_marginStart="7dp"
+            android:text="소통"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/chipStudy"
+            android:layout_width="42dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_tag_study_outline"
+            android:gravity="center"
+            android:layout_marginStart="7dp"
+            android:text="공부"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</LinearLayout>
